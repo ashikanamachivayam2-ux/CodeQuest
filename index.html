@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Programming Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>💻 C Programming Quiz</h1>
+        <p class="subtitle">Test your C programming knowledge!</p>
+
+        <div id="quiz-box">
+            <div class="info">
+                <span id="question-number">Question 1/10</span>
+                <span>Basic Level</span>
+            </div>
+
+            <div class="progress">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question">Question appears here</h2>
+
+            <div id="options"></div>
+
+            <button id="next-btn" onclick="nextQuestion()">
+                Next Question →
+            </button>
+        </div>
+
+        <div id="result-box" class="hidden">
+            <h2>🎉 Quiz Completed!</h2>
+            <p id="score"></p>
+            <p id="message"></p>
+            <button onclick="restartQuiz()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
